@@ -1,0 +1,3 @@
+smoke_deleted 2
+profiles_deleted 6
+favorites_deleted 3
